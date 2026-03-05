@@ -1,0 +1,87 @@
+#a
+{
+border:2 px;
+font_weight:bold;
+font_size:24 px;
+}
+#b
+{
+width:50px;
+height:50px;
+border:2px dotted green;
+padding:10px;
+font_weight:bold;
+color:red;
+}
+#c
+{
+width:50px;
+height:50px;
+border:3px dashed red;
+padding:10px;
+font_weight:bold;
+color:green;
+}
+#d
+{
+width:40px;
+height:40px
+border:3px solid brown; 
+padding:10px;
+font_weight:bold;
+color:blue;
+}
+#e
+{
+width:30px;
+height:30px;
+border:3px double violet;
+padding:10px;
+font_weight:bold;
+color:pink;
+}
+#f
+{
+width:40px;
+height:30px;
+border:3px groove pink; 
+padding:20,40px;
+font_weight:bold;
+color:black;
+}
+#g
+{
+width:50px;
+height:40px;
+border:3px ridge red; 
+padding:20px;
+font_weight:bold;
+color:yellow;
+}
+#h
+{
+width:40px;
+height:50px;
+border:3px inset green;
+padding:30px;
+font_weight:bold;
+color:purple;
+}
+#i
+{
+width:30px;
+height:60px;
+border:3px outset black;
+padding:10px;
+font_weight:bold;
+color:blue;
+}
+#j
+{
+width:50px;
+height:50px;
+border:3px hidden orange; 
+padding:20px;
+font_weight:bold;
+color:red;
+}
